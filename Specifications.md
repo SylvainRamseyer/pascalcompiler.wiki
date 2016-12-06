@@ -203,6 +203,7 @@ WRITELN
 {flow control}
 IF
 THEN
+ELSE
 REPEAT
 UNTIL
 WHILE
